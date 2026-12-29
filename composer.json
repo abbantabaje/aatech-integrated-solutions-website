@@ -1,0 +1,26 @@
+{
+    "name": "aatech/aatech-integrated-solutions-website",
+    "description": "Corporate website, project portfolio and admin management system for AATech Integrated Solutions Ltd.",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.0",
+        "ext-pdo": "*",
+        "ext-mbstring": "*",
+        "ext-fileinfo": "*",
+        "ext-json": "*"
+    },
+    "suggest": {
+        "ext-gd": "Needed to resize/re-encode uploaded images.",
+        "ext-openssl": "Needed for secure token generation."
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    }
+}

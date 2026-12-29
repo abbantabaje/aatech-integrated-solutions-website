@@ -1,0 +1,35 @@
+# Dependencies
+/vendor/
+/node_modules/
+
+# Environment / secrets
+.env
+
+# Runtime & lock files
+/install.lock
+/storage/logs/*
+!/storage/logs/.gitkeep
+
+# Uploaded media (runtime content)
+/public/uploads/*
+!/public/uploads/.gitkeep
+!/public/uploads/.htaccess
+!/public/uploads/projects/
+/public/uploads/projects/*
+!/public/uploads/projects/.gitkeep
+/public/uploads/services/*
+!/public/uploads/services/.gitkeep
+/public/uploads/blog/*
+!/public/uploads/blog/.gitkeep
+/public/uploads/testimonials/*
+!/public/uploads/testimonials/.gitkeep
+/public/uploads/company/*
+!/public/uploads/company/.gitkeep
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+.idea/
+.vscode/
