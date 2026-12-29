@@ -9,6 +9,8 @@ administration dashboard for **AATech Integrated Solutions Ltd**
 Built with plain PHP 8 + MySQL and a small custom MVC layer — no heavy
 framework, easy to deploy on any standard shared PHP host.
 
+**Source repository:** https://github.com/abbantabaje/aatech-integrated-solutions-website
+
 ---
 
 ## Company details (used throughout the site)

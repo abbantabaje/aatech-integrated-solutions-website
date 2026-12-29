@@ -164,7 +164,10 @@ INSERT INTO `service_features` (`service_id`, `feature`, `sort_order`) VALUES
 
 -- --------------------------------------------------------------------------
 -- Existing product: AATech Digital Safety & Literacy Platform
--- The GitHub URL will be added once the existing repository is verified.
+-- GitHub repository (verified, public):
+--   https://github.com/abbantabaje/aatech-digital-safety
+-- This product is maintained in its own existing repository and is NOT
+-- recreated here. Only the portfolio entry links to it.
 -- --------------------------------------------------------------------------
 INSERT INTO `projects`
 (`id`, `title`, `slug`, `category_id`, `short_description`, `description`, `technologies`, `client_name`, `client_authorised`, `location`, `completion_date`, `live_url`, `github_url`, `status`, `is_featured`, `is_demo`)
@@ -173,7 +176,7 @@ VALUES
  'An early-stage platform to improve digital safety awareness and literacy.',
  '<p>The AATech Digital Safety & Literacy Platform is an early-stage product focused on helping users build safer digital habits and stronger digital literacy. It is maintained as a separate product with its own repository.</p><h3>Implemented features</h3><ul><li>Core platform structure and content foundation.</li><li>Public-facing informational pages.</li></ul><h3>Planned features</h3><ul><li>Interactive learning modules and assessments.</li><li>User accounts and progress tracking.</li><li>AI-assisted guidance and content recommendations.</li></ul><p><em>This entry is linked to the existing project repository. Feature status is documented honestly and updated as the product develops.</em></p>',
  'PHP, MySQL, JavaScript, HTML5, CSS3',
- NULL, 0, 'Katsina State, Nigeria', NULL, NULL, NULL,
+ NULL, 0, 'Katsina State, Nigeria', NULL, NULL, 'https://github.com/abbantabaje/aatech-digital-safety',
  'published', 1, 0);
 
 -- --------------------------------------------------------------------------
